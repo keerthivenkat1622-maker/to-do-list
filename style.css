@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f5;
+}
+
+.container {
+  width: 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.todo-app {
+  width: 280px;
+  padding: 20px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.todo-app h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: small;
+}
+
+.input-area {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  gap:5px;
+  border-radius: 8px 0 0 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.input-area button {
+  width: 45px;
+  border: none;
+  background: #b61abc;
+  color: white;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+.input-area button i {
+  font-size: 16px;
+}
+
+#task-list {
+  list-style: none;
+}
+
+#task-list li {
+  background: #f8f9fa;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+#task-list li.success span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #c213cf;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.todos-container {
+  position: relative;
+}
+
+.empty-img {
+  width: 100%;
+  margin-top: 10px;
+  opacity: 0.6;
+}
+/* 📱 Mobile */
+@media (max-width:480px){
+
+.container{
+  width:100%;
+  padding:10px;
+}
+
+.todo-app{
+  width:100%;
+  padding:15px;
+}
+
+.todo-app h1{
+  font-size:16px;
+}
+
+.input-area input{
+  padding:8px;
+}
+
+.input-area button{
+  width:40px;
+}
+
+#task-list li{
+  padding:8px 10px;
+  font-size:14px;
+}
+
+}
+
+/* 📱 Tablet */
+@media (min-width:481px) and (max-width:768px){
+
+.container{
+  width:100%;
+}
+
+.todo-app{
+  width:320px;
+}
+
+}
+
+/* 💻 Large screens */
+@media (min-width:769px){
+
+.container{
+  width:400px;
+}
+
+.todo-app{
+  width:280px;
+}
+
+}
